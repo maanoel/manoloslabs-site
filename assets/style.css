@@ -38,6 +38,15 @@
   --accent-soft: rgb(140 213 180 / 0.12);
 }
 
+/* Páginas dos apps em desenvolvimento: cada uma troca o acento e o brilho do fundo.
+   Todos os acentos são claros: texto AA sobre night e surface. */
+.theme-focopomodoro { --accent: #FFB596; --accent-ink: #3A0F00; --accent-soft: rgb(255 181 150 / 0.12); --glow: rgb(217 58 43 / 0.24); }
+.theme-rastro       { --accent: #9BE3C3; --accent-ink: #0A3B2A; --accent-soft: rgb(155 227 195 / 0.12); --glow: rgb(31 111 84 / 0.30); }
+.theme-copocheio    { --accent: #67D8F2; --accent-ink: #0B0B0C; --accent-soft: rgb(103 216 242 / 0.12); --glow: rgb(31 167 201 / 0.24); }
+.theme-bolso        { --accent: #FCE3B4; --accent-ink: #2E1C00; --accent-soft: rgb(252 227 180 / 0.12); --glow: rgb(127 84 16 / 0.30); }
+.theme-fichaviva    { --accent: #B9E6D2; --accent-ink: #0A3B2A; --accent-soft: rgb(185 230 210 / 0.12); --glow: rgb(31 111 84 / 0.26); }
+.theme-meuvoto      { --accent: #C9D3E0; --accent-ink: #1C2430; --accent-soft: rgb(201 211 224 / 0.12); --glow: rgb(71 85 105 / 0.34); }
+
 *, *::before, *::after { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
 
@@ -61,6 +70,14 @@ body.theme-focoblock {
   background-image:
     radial-gradient(60rem 32rem at 80% -10%, rgb(31 111 84 / 0.28), transparent 70%),
     radial-gradient(48rem 28rem at -10% 10%, rgb(62 230 224 / 0.06), transparent 70%),
+    linear-gradient(var(--hairline) 1px, transparent 1px),
+    linear-gradient(90deg, var(--hairline) 1px, transparent 1px);
+}
+
+body.theme-app {
+  background-image:
+    radial-gradient(60rem 32rem at 80% -10%, var(--glow), transparent 70%),
+    radial-gradient(48rem 28rem at -10% 10%, rgb(124 92 255 / 0.08), transparent 70%),
     linear-gradient(var(--hairline) 1px, transparent 1px),
     linear-gradient(90deg, var(--hairline) 1px, transparent 1px);
 }
@@ -231,6 +248,7 @@ a:hover { text-decoration-thickness: 2px; }
 /* Apps lado a lado */
 .app-grid { display: grid; gap: 1.25rem; list-style: none; padding: 0; margin: 0; }
 @media (min-width: 46rem) { .app-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 66rem) { .app-grid { grid-template-columns: repeat(3, 1fr); } }
 .app-card { display: flex; flex-direction: column; gap: 1rem; padding: 2rem; height: 100%; }
 .app-card:hover { background: var(--glass-hover); transform: translateY(-2px); }
 .app-card-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
@@ -302,6 +320,75 @@ img.founder-avatar { object-fit: cover; padding: 0; box-shadow: 0 0 0 4px rgb(62
 .product-visual { justify-self: center; width: min(100%, 20rem); text-align: center; }
 .product-icon { width: min(100%, 12rem); margin: 0 auto; filter: drop-shadow(0 18px 40px rgb(31 111 84 / 0.5)); }
 .product-visual .meta { display: block; margin-top: 1.5rem; }
+
+/* Telas de celular, adaptadas dos protótipos aprovados. Desenho estático, sem JS:
+   o celular inteiro é uma imagem (role="img") com descrição, e a legenda explica a tela. */
+.phones { display: flex; flex-wrap: wrap; justify-content: center; gap: 2.5rem 2rem; list-style: none; padding: 0; margin: 0; }
+.phone-shot { margin: 0; width: 17rem; max-width: 100%; }
+.phone-shot figcaption { margin-top: 1rem; color: var(--muted); font-size: 0.95rem; line-height: 1.55; }
+.phone-shot figcaption b { display: block; color: var(--ink); font-weight: 600; }
+.phone {
+  --ph-bg: #F6F7F4; --ph-card: #FFFFFF; --ph-on: #17201B; --ph-muted: #4F5A53;
+  --ph-primary: #1F6F54; --ph-on-primary: #FFFFFF; --ph-soft: #CDEBDD; --ph-on-soft: #0A3B2A;
+  --ph-quiet: #EAEEE8; --ph-line: #DEE4DC; --ph-nav: #F0F3EE;
+  --ph-warn: #FFE2B8; --ph-on-warn: #3A2200;
+  display: flex; flex-direction: column; overflow: hidden;
+  height: 36rem; border-radius: 2.1rem; border: 8px solid #04060D;
+  box-shadow: 0 0 0 1px var(--hairline-strong), 0 24px 48px rgb(0 0 0 / 0.45);
+  background: var(--ph-bg); color: var(--ph-on);
+  font-family: var(--font-sans); font-size: 0.8rem; line-height: 1.35;
+}
+.phone--terracota {
+  --ph-bg: #FFF8F4; --ph-on: #241A15; --ph-muted: #55433B;
+  --ph-primary: #A6461F; --ph-soft: #FFDBCC; --ph-on-soft: #3A0F00;
+  --ph-quiet: #F6EBE4; --ph-line: #EADFD8; --ph-nav: #FBF1EB;
+  --ph-warn: #FFDEA8; --ph-on-warn: #2D1C00;
+}
+.phone--escuro {
+  --ph-bg: #0B0B0C; --ph-card: #18181B; --ph-on: #EDEDEF; --ph-muted: #A1A1AA;
+  --ph-primary: #67D8F2; --ph-on-primary: #0B0B0C; --ph-soft: #0F3640; --ph-on-soft: #CDF4FC;
+  --ph-quiet: #222226; --ph-line: #2C2C31; --ph-nav: #141416;
+  --ph-warn: #4A3610; --ph-on-warn: #FBE3BC;
+}
+.phone p { margin: 0; }
+.phone svg { display: inline-block; flex: none; }
+.ph-status { display: flex; justify-content: space-between; padding: 0.55rem 1.1rem 0; font-size: 0.72rem; font-weight: 600; flex: none; }
+.ph-body { flex: 1; min-height: 0; display: flex; flex-direction: column; gap: 0.65rem; padding: 0.7rem 0.95rem 0.95rem; }
+.ph-center { align-items: center; text-align: center; }
+.ph-title { font-size: 1.45em; font-weight: 700; line-height: 1.15; letter-spacing: -0.01em; }
+.ph-sub { font-size: 1.02em; font-weight: 700; }
+.ph-muted { color: var(--ph-muted); }
+.ph-small { font-size: 0.86em; }
+.ph-big { font-weight: 700; line-height: 1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
+.ph-row { display: flex; align-items: center; gap: 0.5rem; }
+.ph-between { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+.ph-grid { display: grid; grid-template-columns: repeat(var(--cols, 2), 1fr); gap: 0.45rem; }
+.ph-card { background: var(--ph-card); border-radius: 0.8rem; padding: 0.6rem 0.75rem; box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
+.ph-list { background: var(--ph-card); border-radius: 0.8rem; overflow: hidden; box-shadow: 0 1px 2px rgb(0 0 0 / 0.08); }
+.ph-li { display: flex; align-items: center; gap: 0.55rem; padding: 0.5rem 0.75rem; border-bottom: 1px solid var(--ph-line); }
+.ph-li:last-child { border-bottom: 0; }
+.ph-note { display: flex; gap: 0.45rem; padding: 0.55rem 0.65rem; border-radius: 0.6rem; background: var(--ph-quiet); font-size: 0.86em; }
+.ph-note--soft { background: var(--ph-soft); color: var(--ph-on-soft); }
+.ph-note--warn { background: var(--ph-warn); color: var(--ph-on-warn); }
+.ph-btn {
+  display: flex; align-items: center; justify-content: center; gap: 0.4rem;
+  min-height: 2.9rem; padding: 0 1rem; border-radius: 999px;
+  background: var(--ph-primary); color: var(--ph-on-primary); font-weight: 600;
+}
+.ph-btn--tonal { background: var(--ph-soft); color: var(--ph-on-soft); }
+.ph-btn--outline { background: transparent; color: var(--ph-on); border: 1.5px solid var(--ph-line); }
+.ph-chip { display: inline-flex; align-items: center; gap: 0.3rem; padding: 0.2rem 0.6rem; border-radius: 999px; background: var(--ph-soft); color: var(--ph-on-soft); font-size: 0.84em; font-weight: 600; }
+.ph-chip--warn { background: var(--ph-warn); color: var(--ph-on-warn); }
+.ph-chip--quiet { background: var(--ph-quiet); color: var(--ph-on); }
+.ph-track { height: 0.4rem; border-radius: 999px; background: var(--ph-quiet); overflow: hidden; }
+.ph-track i { display: block; height: 100%; border-radius: inherit; background: var(--ph-primary); }
+.ph-track--warn i { background: #94570A; }
+.ph-auto { margin-top: auto; }
+.ph-nav { flex: none; display: grid; grid-template-columns: repeat(3, 1fr); padding: 0.45rem 0 0.6rem; border-top: 1px solid var(--ph-line); background: var(--ph-nav); color: var(--ph-muted); font-size: 0.74em; text-align: center; }
+.ph-nav span { display: flex; flex-direction: column; align-items: center; gap: 0.2rem; }
+.ph-nav i { display: grid; place-items: center; width: 2.6rem; height: 1.3rem; border-radius: 999px; }
+.ph-nav .on { color: var(--ph-on); font-weight: 600; }
+.ph-nav .on i { background: var(--ph-soft); }
 
 /* Política: leitura longa */
 .policy { padding-block: clamp(3rem, 2rem + 4vw, 5rem); }
