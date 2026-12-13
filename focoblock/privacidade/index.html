@@ -5,8 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Política de Privacidade — FocoBlock | MANOLOSLabs</title>
   <meta name="description" content="Política de privacidade do FocoBlock: sem conta, sem servidor, sem anúncios. Tudo o que o app sabe sobre você fica no seu aparelho.">
-  <meta name="theme-color" content="#F6F7F4" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#0F1512" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#0B1020">
   <meta name="referrer" content="no-referrer">
   <link rel="canonical" href="https://manoloslabs.com.br/focoblock/privacidade/">
   <meta property="og:type" content="article">
@@ -15,21 +14,21 @@
   <meta property="og:title" content="Política de Privacidade — FocoBlock">
   <meta property="og:description" content="Sem conta, sem servidor, sem anúncios: tudo o que o FocoBlock sabe sobre você fica no seu aparelho.">
   <meta property="og:url" content="https://manoloslabs.com.br/focoblock/privacidade/">
-  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../../assets/logo-mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="../../assets/style.css">
 </head>
-<body>
+<body class="theme-focoblock">
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
   <header class="site-header">
     <div class="wrap">
       <a class="brand" href="../../index.html" aria-label="MANOLOSLabs, página inicial">
-        <svg class="brand-mark" viewBox="32 28 44 53" aria-hidden="true" focusable="false">
-          <path class="shield" d="M52.4,30.6 Q54,30 55.6,30.6 L71.2,36.1 Q74,37.1 74,40.1 L74,52 C74,64.6 65.6,74.4 54,79 C42.4,74.4 34,64.6 34,52 L34,40.1 Q34,37.1 36.8,36.1 Z"/>
-          <path class="sprout" d="M54,55 C54,47 59,42 66,41 C66,49 61,55 54,55 Z M54,58 C54,52 50,48 43,47 C43,54 47,58 54,58 Z"/>
-          <path class="stem" fill="none" stroke-width="3.6" stroke-linecap="round" d="M54,67.5 L54,57 M48,68.5 L60,68.5"/>
+        <svg class="brand-mark grid-mark" viewBox="0 0 76 60" aria-hidden="true" focusable="false">
+          <g class="off"><rect x="16" y="0" width="12" height="12" rx="3"/><rect x="32" y="0" width="12" height="12" rx="3"/><rect x="48" y="0" width="12" height="12" rx="3"/><rect x="32" y="16" width="12" height="12" rx="3"/><rect x="16" y="32" width="12" height="12" rx="3"/><rect x="48" y="32" width="12" height="12" rx="3"/><rect x="16" y="48" width="12" height="12" rx="3"/><rect x="32" y="48" width="12" height="12" rx="3"/><rect x="48" y="48" width="12" height="12" rx="3"/></g>
+          <g class="on"><rect x="0" y="0" width="12" height="12" rx="3"/><rect x="64" y="0" width="12" height="12" rx="3"/><rect x="0" y="16" width="12" height="12" rx="3"/><rect x="16" y="16" width="12" height="12" rx="3"/><rect x="48" y="16" width="12" height="12" rx="3"/><rect x="64" y="16" width="12" height="12" rx="3"/><rect x="0" y="32" width="12" height="12" rx="3"/><rect x="64" y="32" width="12" height="12" rx="3"/><rect x="0" y="48" width="12" height="12" rx="3"/><rect x="64" y="48" width="12" height="12" rx="3"/></g>
+          <rect class="next" x="32" y="32" width="12" height="12" rx="3"/>
         </svg>
-        <span>MANOLOS<b>Labs</b></span>
+        <span class="wordmark"><span class="wordmark-main">MANOLOS</span><span class="wordmark-sub">LABS</span></span>
       </a>
       <nav class="site-nav" aria-label="Principal">
         <ul>
@@ -44,8 +43,8 @@
   <main id="conteudo">
     <!-- Fonte: docs/legal/politica-de-privacidade.md do repositório do app.
          Manter idêntico ao texto de lá (ver tools/README.md). -->
-    <article class="section policy">
-      <div class="wrap prose">
+    <article class="policy">
+      <div class="wrap"><div class="doc">
         <aside class="draft-banner" aria-label="Aviso de rascunho">
           <p><strong>Rascunho — revisar com apoio jurídico antes de publicar.</strong></p>
           <p>Produto: FocoBlock, da MANOLOSLabs. Publicar numa URL pública (pendência P5) e colocar essa URL na Play Console.</p>
@@ -53,16 +52,36 @@
 
         <h1>Política de Privacidade — FocoBlock</h1>
 
-        <p><strong>Vigência:</strong> [data de vigência]<br>
+        <p class="doc-meta"><strong>Vigência:</strong> [data de vigência]<br>
         <strong>Contato:</strong> [e-mail de contato]</p>
 
-        <h2 id="resumo">1. Resumo em uma frase</h2>
+        <nav class="toc" aria-labelledby="titulo-indice">
+          <p class="meta" id="titulo-indice">Índice</p>
+          <ol>
+            <li><a href="#resumo">Resumo em uma frase</a></li>
+            <li><a href="#quem-somos">Quem somos</a></li>
+            <li><a href="#o-que-nao-fazemos">O que NÃO fazemos</a></li>
+            <li><a href="#dados-no-aparelho">O que fica guardado no seu aparelho, e por quê</a></li>
+            <li><a href="#permissoes">Permissões que pedimos e por quê</a></li>
+            <li><a href="#vpn-e-dns">VPN local e DNS</a></li>
+            <li><a href="#sem-backup">Sem backup na nuvem e sem transferência</a></li>
+            <li><a href="#bloqueios-permanentes">Bloqueios permanentes e seus dados</a></li>
+            <li><a href="#apagar-dados">Como apagar seus dados</a></li>
+            <li><a href="#criancas">Crianças</a></li>
+            <li><a href="#seguranca">Segurança</a></li>
+            <li><a href="#seus-direitos">Seus direitos (LGPD e outras leis)</a></li>
+            <li><a href="#mudancas">Mudanças nesta política</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ol>
+        </nav>
+
+        <h2 id="resumo"><span class="n">1.</span> Resumo em uma frase</h2>
         <p>O FocoBlock não tem conta, não tem servidor nosso, não tem anúncios e não envia seus dados de uso para ninguém: tudo o que o app sabe sobre você fica no seu aparelho.</p>
 
-        <h2 id="quem-somos">2. Quem somos</h2>
+        <h2 id="quem-somos"><span class="n">2.</span> Quem somos</h2>
         <p>O FocoBlock é um app Android que ajuda você a usar menos redes sociais e outros apps que prendem a atenção, bloqueando apps e sites e aplicando limites de tempo. O responsável pelo app é [nome do desenvolvedor / razão social], contato em [e-mail de contato].</p>
 
-        <h2 id="o-que-nao-fazemos">3. O que NÃO fazemos</h2>
+        <h2 id="o-que-nao-fazemos"><span class="n">3.</span> O que NÃO fazemos</h2>
         <ul>
           <li>Não exigimos conta, login, e-mail, telefone nem qualquer cadastro.</li>
           <li>Não usamos análise de uso (analytics), telemetria, relatórios de falhas enviados a terceiros nem identificadores de publicidade.</li>
@@ -72,7 +91,7 @@
           <li>Não usamos o Serviço de Acessibilidade do Android, não lemos o conteúdo das telas nem o que você digita ou navega.</li>
         </ul>
 
-        <h2 id="dados-no-aparelho">4. O que fica guardado no seu aparelho, e por quê</h2>
+        <h2 id="dados-no-aparelho"><span class="n">4.</span> O que fica guardado no seu aparelho, e por quê</h2>
         <p>Estes dados são gravados num banco de dados local do app e nunca saem do aparelho:</p>
         <div class="table-scroll">
           <table>
@@ -91,7 +110,7 @@
         </div>
         <p>Os registros de uso e de eventos são mantidos por até 90 dias. Regras e progresso ficam até você apagar os dados (seção 9).</p>
 
-        <h2 id="permissoes">5. Permissões que pedimos e por quê</h2>
+        <h2 id="permissoes"><span class="n">5.</span> Permissões que pedimos e por quê</h2>
         <ul>
           <li><strong>Acesso ao uso (PACKAGE_USAGE_STATS):</strong> permite saber qual app está aberto e quanto tempo você usou cada app, para bloquear e aplicar limites. Concedida por você nas configurações do Android. Os dados são processados só no aparelho.</li>
           <li><strong>Sobrepor a outros apps (SYSTEM_ALERT_WINDOW):</strong> permite mostrar a tela de bloqueio por cima de um app bloqueado.</li>
@@ -104,7 +123,7 @@
         </ul>
         <p>Você pode revogar qualquer permissão a qualquer momento nas configurações do Android; sem elas, o bloqueio correspondente deixa de funcionar e o app avisa.</p>
 
-        <h2 id="vpn-e-dns">6. VPN local e DNS</h2>
+        <h2 id="vpn-e-dns"><span class="n">6.</span> VPN local e DNS</h2>
         <p>Para bloquear sites, o app cria uma VPN <strong>local</strong>. Ela não é uma VPN comum: não leva seu tráfego para servidor nenhum nosso e não usa servidor remoto da VPN.</p>
         <ul>
           <li>A VPN só captura as consultas de <strong>DNS</strong> (a "agenda de endereços" que traduz um nome de site em número). Ela não lê nem guarda o conteúdo do que você acessa, nem seus dados de navegação.</li>
@@ -114,13 +133,13 @@
           <li>Limites honestos: navegadores com DNS seguro (DoH) próprio e o "DNS privado" do Android contornam o filtro de sites. O app avisa quando detecta o DNS privado ligado. Só pode haver uma VPN ativa por vez no aparelho.</li>
         </ul>
 
-        <h2 id="sem-backup">7. Sem backup na nuvem e sem transferência</h2>
+        <h2 id="sem-backup"><span class="n">7.</span> Sem backup na nuvem e sem transferência</h2>
         <p>Os dados do app não são copiados para a nuvem (nem para o backup do Google) nem transferidos para outro aparelho. Num aparelho novo, o app começa vazio, inclusive sem os bloqueios permanentes.</p>
 
-        <h2 id="bloqueios-permanentes">8. Bloqueios permanentes e seus dados</h2>
+        <h2 id="bloqueios-permanentes"><span class="n">8.</span> Bloqueios permanentes e seus dados</h2>
         <p>Bloquear um app ou site pelo FocoBlock é permanente por decisão de projeto; o app avisa isso antes de você confirmar. Isso não é um dado enviado a ninguém, e sim uma regra guardada no aparelho. A única forma de remover os bloqueios é apagar os dados do app ou desinstalá-lo, o que apaga também seu progresso (seção 9).</p>
 
-        <h2 id="apagar-dados">9. Como apagar seus dados</h2>
+        <h2 id="apagar-dados"><span class="n">9.</span> Como apagar seus dados</h2>
         <p>Como nada sai do aparelho, basta:</p>
         <ul>
           <li><strong>Limpar os dados do app</strong> (Configurações do Android, Apps, FocoBlock, Armazenamento, Limpar dados), ou</li>
@@ -128,21 +147,21 @@
         </ul>
         <p>Ambos apagam regras, histórico, eventos e progresso, e não é possível recuperar. Também é possível revogar o consentimento da VPN e as permissões nas configurações do Android.</p>
 
-        <h2 id="criancas">10. Crianças</h2>
+        <h2 id="criancas"><span class="n">10.</span> Crianças</h2>
         <p>O FocoBlock é destinado a pessoas com 13 anos ou mais e não é direcionado a crianças menores de 13 anos. Não coletamos dados de ninguém, inclusive de menores. Adolescentes devem usar o app com o conhecimento dos pais ou responsáveis. Pais e responsáveis que configurarem o app num aparelho de um menor devem saber que o bloqueio é permanente e que o app não envia relatórios a terceiros.</p>
 
-        <h2 id="seguranca">11. Segurança</h2>
+        <h2 id="seguranca"><span class="n">11.</span> Segurança</h2>
         <p>Os dados ficam no armazenamento privado do app, protegido pelo sistema Android. Como não há servidor, não há dados nossos em trânsito. A comunicação de DNS descrita na seção 6 segue o comportamento normal do seu aparelho e da sua rede.</p>
 
-        <h2 id="seus-direitos">12. Seus direitos (LGPD e outras leis)</h2>
+        <h2 id="seus-direitos"><span class="n">12.</span> Seus direitos (LGPD e outras leis)</h2>
         <p>Como não coletamos nem armazenamos seus dados em nossos sistemas, não há dados seus conosco para acessar, corrigir ou excluir; você tem controle total no aparelho (seção 9). Em caso de dúvida, fale com [e-mail de contato]. Se você é do Brasil, a base legal do tratamento no aparelho é o seu consentimento (permissões e uso do app) e a execução da função que você pediu (LGPD, art. 7º) [revisar com apoio jurídico].</p>
 
-        <h2 id="mudancas">13. Mudanças nesta política</h2>
+        <h2 id="mudancas"><span class="n">13.</span> Mudanças nesta política</h2>
         <p>Se mudarmos algo (por exemplo, se um dia passarmos a tratar dados fora do aparelho), atualizaremos esta página e avisaremos dentro do app antes da mudança valer. Qualquer coleta futura exigirá novo consentimento.</p>
 
-        <h2 id="contato">14. Contato</h2>
+        <h2 id="contato"><span class="n">14.</span> Contato</h2>
         <p>[e-mail de contato]</p>
-      </div>
+      </div></div>
     </article>
   </main>
 

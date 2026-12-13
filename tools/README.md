@@ -4,7 +4,8 @@ Site estático da MANOLOSLabs, sem etapa de build: os arquivos HTML e CSS são s
 
 ## Regras
 
-- **Links sempre relativos** (`assets/style.css`, `../index.html`), para o site funcionar tanto em `https://manoloslabs.com.br/` quanto em `https://maanoel.github.io/manoloslabs-site/`.
+- **Links sempre relativos** (`assets/style.css`, `../index.html`), para o site funcionar tanto em `https://manoloslabs.com.br/` quanto em `https://maanoel.github.io/manoloslabs-site/`. Única exceção: `404.html` usa links a partir da raiz (`/`), porque o GitHub Pages a serve em qualquer profundidade de URL; ela só fica correta no domínio próprio.
+- **Marca:** `assets/logo.svg` (símbolo + nome) e `assets/logo-mark.svg` (só o símbolo, também favicon). O escudo verde com broto é o ícone do FocoBlock, não da MANOLOSLabs: use só na página e no cartão do app.
 - **Nenhuma requisição externa:** sem fontes da web, CDNs, analytics, cookies ou rastreadores. Privacidade é a promessa da marca.
 
 ## Política de privacidade do FocoBlock
