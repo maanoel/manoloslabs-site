@@ -264,6 +264,7 @@ a:hover { text-decoration-thickness: 2px; }
   border: 1px solid var(--hairline-strong);
   font-family: var(--font-mono); font-size: 1.6rem; font-weight: 600; color: var(--ink); letter-spacing: 0.05em;
 }
+img.founder-avatar { object-fit: cover; padding: 0; box-shadow: 0 0 0 4px rgb(62 230 224 / 0.12); }
 .founder h3 { font-size: 1.45rem; margin-bottom: 0.2rem; }
 .founder { align-items: start; }
 .founder .meta { display: block; margin-bottom: 0.9rem; color: var(--violet-text); }
