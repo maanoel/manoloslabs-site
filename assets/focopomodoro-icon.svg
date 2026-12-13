@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="22 22 64 64" role="img" aria-label="Ícone do FocoPomodoro: um tomate com ponteiros de relógio">
+  <rect x="22" y="22" width="64" height="64" rx="16" fill="#FFF1E8"/>
+  <path fill="#D93A2B" d="M54,42 C66,42 75,49.5 75,60 C75,70.5 66,78 54,78 C42,78 33,70.5 33,60 C33,49.5 42,42 54,42 Z"/>
+  <path fill="#3B8A63" d="M54,46.5 C51.5,44.5 47,44 43.5,45.5 C46.5,42.5 50,41.6 52.2,41.8 C51.6,38.6 49.6,36.2 47,35 C50.8,34.8 53.4,36.6 54,39.2 C54.6,36.6 57.2,34.8 61,35 C58.4,36.2 56.4,38.6 55.8,41.8 C58,41.6 61.5,42.5 64.5,45.5 C61,44 56.5,44.5 54,46.5 Z"/>
+  <path fill="none" stroke="#FFF1E8" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round" d="M54,51 L54,61 L61,65"/>
+  <circle cx="54" cy="61" r="2.2" fill="#FFF1E8"/>
+</svg>
